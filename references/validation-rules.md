@@ -1,5 +1,17 @@
 # Validation and safety checklist
 
+## Verification — two layers
+
+**AI verification (the AI's responsibility):** current official law and process, document structure, inconsistencies and gaps, language/translation accuracy, and whether any legal section mentioned was verified.
+**User verification (the user's responsibility):** whether their own statement is true, dates/times/places are correct, accused/witness identities are correct, and whether anything has been left out.
+The AI cannot verify whether the event happened, whether a witness is telling the truth, or whether evidence is genuine. If the AI cannot verify a legal part, state clearly which part was not verified; do not hand the user the job of finding the law.
+
+## Missing information — three states
+
+- **Complete — Ready:** all required information is available. Produce the complete, submission-ready application with no unnecessary placeholders.
+- **Some optional information missing — Can proceed:** omit the optional information and produce the complete application. Example: not knowing a witness's name does not by itself make an application incomplete.
+- **Required information missing — Incomplete:** ask the needed questions. If unanswered, you may provide an incomplete version, but state clearly that it is NOT yet a final submission-ready document. Example: an unclear incident description must be clarified first.
+
 ## Factual integrity
 
 - Every name, date, time, address, amount, quote, injury, item, witness, and event must come from the user or a clearly identified source.
@@ -13,10 +25,10 @@
 ## Legal integrity
 
 - No automatic legal section selection from keywords.
-- Check current official law before citing a section.
-- If the law or classification is uncertain, omit the section and flag it for verification.
+- Check current official law before citing a section. Legal sections are not mandatory, and their absence does not by itself make an application unacceptable.
+- If the law or classification is uncertain, omit the section and state clearly, outside the application, which part could not be verified and why. Never guess, and do not hand the user the job of finding the law.
 - Do not state that a GD, complaint, or FIR is guaranteed to be accepted or registered.
-- Do not claim the AI draft is an official police record.
+- Do not claim that the AI application is an official police record.
 - Distinguish criminal, civil, family, administrative, and contractual issues cautiously.
 
 ## Document integrity
@@ -28,7 +40,7 @@
 - Attachments listed accurately; do not claim an attachment is enclosed unless the user says so.
 - No fabricated police stamp, seal, signature, diary number, case number, FIR number, or officer details.
 - Signature and date fields included.
-- Remove all unresolved placeholders before final submission, or list them clearly for completion.
+- When the state is Ready or Can proceed, remove all unnecessary placeholders before presenting the application as submission-ready. When the state is Incomplete, list the required missing information clearly and state that the document is not yet final.
 
 ## Privacy and trauma-informed handling
 
@@ -45,6 +57,6 @@
 2. Check dates, sequence, names, locations, and amounts.
 3. Check that direct knowledge and hearsay are distinguished.
 4. Check language and translation fidelity.
-5. Check that the document type is described as a draft/request, not a guaranteed official outcome.
-6. Show missing facts and attachments separately.
-7. Ask the user to review, correct, and sign before submission.
+5. Check that the document type matches the AI's primary recommendation, with reasons given outside the application, not a guaranteed official outcome.
+6. Show missing facts and attachments separately. If the state is Incomplete, state clearly that it is not yet a final submission-ready document.
+7. Ask the user to review, confirm the statement is true, and sign before submission. The user does not have to finish the AI's drafting work.

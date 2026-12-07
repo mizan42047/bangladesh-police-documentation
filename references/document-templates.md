@@ -1,6 +1,6 @@
 # Document templates
 
-Templates are starting structures, not mandatory official forms. Adapt only to the facts, the user's language choice, and current official instructions. Replace every square-bracket placeholder with user-provided information or leave it clearly marked for completion. Never invent data.
+Templates are starting structures for complete, submission-ready applications, not mandatory official forms. Adapt only to the facts, the user's language choice, and current official instructions. A Ready application must have no unnecessary placeholders: resolve required information first (see SKILL.md, "Missing information — three states"). Never invent data.
 
 ## A. Bengali GD application
 
@@ -54,13 +54,13 @@ Contact: [number]
 Date: [date]  
 Signature: __________________
 
-## C. Bengali written information / Ejahar draft
+## C. Bengali written information / Ejahar — submission-ready
 
 বরাবর  
 ভারপ্রাপ্ত কর্মকর্তা  
 [থানার নাম], [জেলা]।
 
-**বিষয়: [ঘটনার সংক্ষিপ্ত বিষয়] সম্পর্কে লিখিত তথ্য/অভিযোগ।**
+**বিষয়: আমলযোগ্য অপরাধ সংক্রান্ত লিখিত তথ্য / এজাহার — [ঘটনার সংক্ষিপ্ত বিষয়]।**
 
 জনাব,
 
@@ -86,15 +86,15 @@ Signature: __________________
 [তারিখ]  
 স্বাক্ষর: __________________
 
-**নোট:** এটি অভিযোগকারী/তথ্যদাতার খসড়া। পুলিশের আনুষ্ঠানিক FIR রেকর্ড, নম্বর, ধারা বা endorsement কেবল সংশ্লিষ্ট কর্তৃপক্ষ নির্ধারণ ও সম্পন্ন করবে।
+**নোট:** এটি অভিযোগকারী/তথ্যদাতার সম্পূর্ণ লিখিত তথ্য / এজাহার। পুলিশের আনুষ্ঠানিক FIR রেকর্ড, নম্বর, ধারা বা endorsement কেবল সংশ্লিষ্ট কর্তৃপক্ষ নির্ধারণ ও সম্পন্ন করবে। এজাহার আর FIR এক নয়: এজাহার তথ্যদাতার দেওয়া তথ্য, FIR পুলিশের আনুষ্ঠানিক নথি।
 
-## D. English written information / Ejahar draft
+## D. English written information / Ejahar — submission-ready
 
 To  
 The Officer-in-Charge  
 [Police Station], [District].
 
-**Subject: Written information/complaint regarding [brief incident description].**
+**Subject: Written information regarding an alleged cognizable offence (Ejahar) — [brief incident description].**
 
 Sir/Madam,
 
@@ -120,7 +120,7 @@ Yours faithfully,
 [Date]  
 Signature: __________________
 
-**Note:** This is a draft of the informant's written information. Only the competent police authority can make the official FIR record and assign official registration details.
+**Note:** This is the informant's complete written information / Ejahar. Only the competent police authority can make the official FIR record and assign official registration details. Ejahar and FIR are not the same: Ejahar is the informant's information, FIR is the police's formal record.
 
 ## E. Bengali general written complaint
 
